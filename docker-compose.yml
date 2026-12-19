@@ -4,7 +4,7 @@
 services:
   caddy:
     container_name: caddy
-    image: ghcr.io/sholdee/caddy-proxy-cloudflare:v2026.1219.110513@sha256:61b2097f31d623978a2fc949df16b845658b2da20c4f625d462a57bf3f80dbc2
+    image: ghcr.io/sholdee/caddy-proxy-cloudflare:v2026.1219.170551@sha256:5e5a80006ee2c2b0aef03daaef9d41666851664d7806cc67486a9004f52fce72
     user: 65532:65532
     privileged: false
     cap_drop:
